@@ -1,0 +1,29 @@
+# Python cache and bytecode
+
+# User database - NEVER commit!
+users.txt
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+config.ini
+secrets.json
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
