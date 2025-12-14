@@ -1,3 +1,5 @@
 Zid1, $2b$12$yRaW0i7DsSU6hjlc/tvn.uXX9LiKqM0r/l1hyvO6GYNIbojYzMW7.
 Zid2, $2b$12$4K8hAcXq9Mkynzexq3/jmelYHPga.oxf4UBvsm/kfv7hVVzIHj0vS
 , $2b$12$j4F3w1phnMN7OzM8RiUAdelWt7IkP/k1uLzrrTlcYz0JajMgKhY4O
+lol, $2b$12$U6LOWzxTOxFXDVgx8Lrpgu7wZdZEjaorxYIAMxkp3N6bS247eNYPu
+mike, $2b$12$RcZCCVNfI7rs44HDyvnZ9OXy7D3Zqb3VeeKZfJlRvR1Rg53YFXHRa
